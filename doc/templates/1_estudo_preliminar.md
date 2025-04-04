@@ -40,7 +40,7 @@ Actualmente existen aplicacións especializadas como:
 - **Hunk Fitness** → para rexistro de adestramentos.  
 - **Microsoft To Do** → para tarefas persoais.
 
-A diferenza está en que **a nosa aplicación integra todas estas funcionalidades nun único espazo**, cun sistema automatizado de alertas e recompensas que mellora a motivación e reduce a carga mental.
+A diferenza está en que **a miña aplicación integra todas estas funcionalidades nun único espazo**, cun sistema automatizado de alertas e recompensas que mellora a motivación e reduce a carga mental.
 
 Aseméllase a ferramentas como **Notion**, pero sen depender de plantillas ou configuracións complexas: todo vén preconfigurado e listo para usarse.
 
