@@ -23,6 +23,7 @@ Esta aplicación pretende ofrecer unha solución práctica a estes retos, combin
 
 ##  Funcionalidades principais
 
+-  Xestión e rexistro de usuarios. 
 -  Rexistro das comidas diarias e cálculo de calorías/macronutrientes.  
 -  Seguimento das sesións de exercicio físico e actividades realizadas.  
 -  Xestión de tarefas diarias cun sistema de completado.  
@@ -55,7 +56,7 @@ Dirixida a:
 - Freelancers.  
 - Calquera persoa que traballe ou estude longas horas fronte ao ordenador e queira mellorar os seus hábitos.
 
-**Idade recomendada:** entre 14 e 50 anos.
+Todas as persoas serían aptas para usar a aplicación xa que será completamente **intuitiva e fácil de usar**.
 
 ---
 
