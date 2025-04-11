@@ -21,12 +21,14 @@ O seu obxectivo principal é favorecer unha mellor xestión do tempo, promover r
 
 3. **Historial de calorías dos alimentos**  
    A aplicación mostrará as calorías rexistradas nos últimos sete días, permitindo ao usuario facer seguimento do seu progreso.
+   Todos os alimentos que estén dispoñibles nesta lista , poderán ser engadidos a listaxe de alimentos do día de forma mais rápida e automática.
 
 4. **Xestión de exercicios**  
    Os usuarios poderán rexistrar os exercicios realizados cada día, engadíndoos ou elimiándoos segundo proceda.
 
 5. **Historial de exercicios**  
    O usuario poderá consultar os exercicios rexistrados durante os últimos sete días para avaliar a súa consistencia e evolución.
+   Os exercicios dispoñibles na lista poderán engadirse na lista dos exercicios do día ao igual que a dos alimentos.
 
 6. **Cálculo de macronutrientes dos alimentos**  
    A medida que se vaian rexistrando alimentos, calcularanse automaticamente os macronutrientes (hidratos de carbono, graxas, proteínas) e as calorías inxeridas ao longo do día, mostrándoos de forma gráfica.
@@ -44,6 +46,9 @@ O seu obxectivo principal é favorecer unha mellor xestión do tempo, promover r
     Os usuarios recibirán medallas virtuais ao rexistrar hábitos de forma constante (comidas, exercicio ou tarefas).  
 
     Cando se acaden certos logros acumulados, poderá ofrecerse unha recompensa física como camisetas, tazas ou chaveiros de edición limitada.
+
+11. **Cambio do estilo a modo escuro**
+   Mediante un botón poderase cambiar os estilos da páxina alternando entre modo claro e escuro.
 
 ---
 
