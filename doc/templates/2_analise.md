@@ -53,6 +53,9 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 11. **Cambio de tema escuro/claro**  
     Mediante un botón, poderase alternar entre modo claro e modo escuro para mellorar a experiencia visual.
 
+12. **Xestión dos datos do usuario**
+   Mediante unha pantalla chamada "Profile" , o usuario poderá ver todos os seus datos(estatura,peso,obxectivos...) e cambialos, podendo recalcular así as súas calorías e auga do día. 
+
 ---
 
 ### Funcionalidades Premium
@@ -64,10 +67,15 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    Visualización dos rexistros de auga nos últimos sete días. Tamén se poderá engadir rápidamente ao rexistro diario desde o historial.
 
 3. **Personalización das comidas**  
-   Os usuarios poderán crear as súas propias categorías de comida (ex. almorzo, media mañá, merenda…), en lugar dos catro bloques fixos (almorzo, comida, cea, outros), aumentando a flexibilidade.
+   Os usuarios poderán crear as súas propias categorías de comida (ex. almorzo, media mañá, merenda…), en lugar dos catro bloques fixos (almorzo, comida, cea, outros),elixindo un icono persoalizado, aumentando a flexibilidade.
+   Tamén se poderá arrastrar os bloques para recolocalos como considere sen necesidade de borralos.
 
 4. **Creación de plantillas de adestramento**  
    Permitirase gardar plantillas de exercicios (ex. “Pernas”, “Peito e tríceps) que poderán cargarse rápidamente. Estas plantillas poderanse editar ou adaptar segundo o día, reducindo o tempo de rexistro.
+   A hora da creación o usuario tamén poderá elixir un icono persoalizado para cada plantilla
+
+5. **Posibilidade de obtención de medallas limitadas**
+   Os usuarios terán dispoñibles medallas que lles outorgarán recompensas limitadas tras completar o obxectivos indicados.
 
 ---
 
