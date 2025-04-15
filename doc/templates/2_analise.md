@@ -77,7 +77,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 
 Para acceder á aplicación será obrigatorio rexistrarse.
 
-Haberá entonces dous tipo de usuarios: **usuario gratuito** ou **usuario premium** segundo teñan ou non a subscrición de pago.
+Haberá entonces dous tipo de usuarios: **usuario gratuito** e **usuario premium** segundo teñan ou non a subscrición de pago.
 
 ---
 
