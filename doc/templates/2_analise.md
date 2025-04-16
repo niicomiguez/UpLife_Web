@@ -58,10 +58,9 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
     Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 
 12. **Xestión dos datos do usuario**
-   1. Consultar datos almacenados.
-   2. Cambiar información relativa as medidas do usuario(peso,altura,obxectivos...).
-   3. Recalcular requerimentos enerxéticos e de hidratación do usuario.
-   4. Cambiar icona de perfil.
+   1. Engadir tarefas.
+   2. Eliminar tarefas.
+   3. Completar tarefas.
 
 ---
 
