@@ -48,6 +48,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    1. Engadir tarefas.
    2. Eliminar tarefas.
    3. Completar tarefas.
+   
    No momento de engadir as tarefas o usuario terá a opción de engadir unha hora concreta a que recibirá un aviso ou simplemente deixar a hora vacía para non ser avisado.
 
 10. **Sistema de recompensas e medallas**  
