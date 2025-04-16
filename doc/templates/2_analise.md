@@ -57,11 +57,8 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 11. **Modo claro/escuro**  
    Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 
-12. **Xestión dos datos do usuario**
+12. **Xestión dos datos do usuario**  
    O usuario poderá consultas os seus datos e cambialos de forma que se recalcularán os parámetros que sexan dependentes dos datos modificados.
-
-11. **Modo claro/escuro**  
-   Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 ---
 
 ### Funcionalidades Premium
