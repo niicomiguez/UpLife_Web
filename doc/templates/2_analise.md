@@ -71,14 +71,16 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    Consulta dos rexistros dos últimos sete días con posibilidade de engadido rápido ao día actual.
 
 3. **Personalización das comidas**  
-   1. Creación de categorías personalizadas (ex. almorzo, media mañá, merenda...).
+   1. Creación de grupos personalizados (ex. almorzo, media mañá, merenda...).
    2. Elección de iconas. 
-   3. Reordenación dos bloques mediante arrastre.
+   3. Reordenación dos grupos mediante arrastre.
+   4. Eliminación dos grupos.
 
 4. **Plantillas de adestramento**  
    1. Creación de rutinas prediseñadas (ex. "Pernas", "Peito e tríceps"), personalizables e reutilizables con dous clics. 
    2. Posibilidade de seleccionar unha icona personalizada.
    3. Engadir as plantillas aos exercicios do día.
+   4. Eliminación das plantillas creadas.
 
 5. **Medallas exclusivas e recompensas limitadas**  
    Acceso a medallas de edición limitada que desbloquean recompensas especiais ao acadar obxectivos concretos.
