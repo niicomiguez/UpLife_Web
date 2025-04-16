@@ -16,17 +16,21 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 
 ### Funcionalidades Gratuitas
 
-1. **Xestión de usuarios**  
-   Rexistro de contas, inicio de sesión mediante correo e contrasinal, e eliminación da conta.
+1. **Xestión de usuarios**
+   1. Rexistro de contas
+   2. Inicio de sesión mediante correo e contrasinal
+   3. Eliminación da conta.
 
 2. **Rexistro de alimentos diarios**  
-   O usuario poderá engadir e eliminar os alimentos consumidos ao longo do día.
+   1. Engadir comidas.
+   2. Eliminar os alimentos engadidos.
 
 3. **Historial de alimentos**  
    Amosaranse os rexistros dos últimos sete días, permitindo engadir alimentos previos de forma rápida.
 
 4. **Rexistro de exercicios diarios**  
-   Posibilidade de engadir e eliminar os exercicios realizados durante o día.
+   1. Engadir exercicios.
+   2. Eliminar exercicios engadidos.
 
 5. **Historial de exercicios**  
    Consulta dos exercicios rexistrados nos últimos sete días e engadido rápido ao día actual.
@@ -40,8 +44,11 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 8. **Cálculo do IMC**  
    O usuario poderá introducir o seu peso e estatura para obter o Índice de Masa Corporal, amosándose tamén unha gráfica co rango saudable.
 
-9. **Xestión de tarefas personalizadas**  
-   Engadir e eliminar tarefas, con opción de aviso a unha hora específica ou simple almacenamento por data.
+9. **Xestión de tarefas personalizadas**
+   1. Engadir tarefas.
+   2. Eliminar tarefas.
+   3. Completar tarefas.
+   No momento de engadir as tarefas o usuario terá a opción de engadir unha hora concreta a que recibirá un aviso ou simplemente deixar a hora vacía para non ser avisado.
 
 10. **Sistema de recompensas e medallas**  
     Obtención de medallas virtuais pola constancia nos rexistros. Algunhas medallas permitirán obter recompensas físicas (camisetas, tazas, chaveiros...).
@@ -49,24 +56,32 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 11. **Modo claro/escuro**  
     Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 
-12. **Xestión dos datos do usuario**  
-    Desde a pantalla "Profile", o usuario poderá consultar e modificar datos como estatura, peso e obxectivos, recalculando automáticamente os seus valores de referencia.
+12. **Xestión dos datos do usuario**
+   1. Consultar datos almacenados.
+   2. Cambiar información relativa as medidas do usuario(peso,altura,obxectivos...).
+   3. Recalcular requerimentos enerxéticos e de hidratación do usuario.
+   4. Cambiar icona de perfil.
 
 ---
 
 ### Funcionalidades Premium
 
 1. **Rexistro de auga inxerida**  
-   Engadir e eliminar os consumos diarios de auga.
+   1. Engadir rexistros de auga.
+   2. Eliminar rexistros de auga.
 
 2. **Historial de auga inxerida**  
    Consulta dos rexistros dos últimos sete días con posibilidade de engadido rápido ao día actual.
 
 3. **Personalización das comidas**  
-   Creación de categorías personalizadas (ex. almorzo, media mañá, merenda...), elección de iconas e reordenación dos bloques mediante arrastre.
+   1. Creación de categorías personalizadas (ex. almorzo, media mañá, merenda...).
+   2. Elección de iconas. 
+   3. Reordenación dos bloques mediante arrastre.
 
 4. **Plantillas de adestramento**  
-   Creación de rutinas prediseñadas (ex. "Pernas", "Peito e tríceps"), personalizables e reutilizables con dous clics. Posibilidade de seleccionar unha icona personalizada.
+   1. Creación de rutinas prediseñadas (ex. "Pernas", "Peito e tríceps"), personalizables e reutilizables con dous clics. 
+   2. Posibilidade de seleccionar unha icona personalizada.
+   3. Engadir as plantillas aos exercicios do día.
 
 5. **Medallas exclusivas e recompensas limitadas**  
    Acceso a medallas de edición limitada que desbloquean recompensas especiais ao acadar obxectivos concretos.
