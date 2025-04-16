@@ -52,10 +52,10 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    No momento de engadir as tarefas o usuario terá a opción de engadir unha hora concreta a que recibirá un aviso ou simplemente deixar a hora vacía para non ser avisado.
 
 10. **Sistema de recompensas e medallas**  
-    Obtención de medallas virtuais pola constancia nos rexistros. Algunhas medallas permitirán obter recompensas físicas (camisetas, tazas, chaveiros...).
+   Obtención de medallas virtuais pola constancia nos rexistros. Algunhas medallas permitirán obter recompensas físicas (camisetas, tazas, chaveiros...).
 
 11. **Modo claro/escuro**  
-    Alternancia entre tema claro e escuro para mellorar a experiencia visual.
+   Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 
 12. **Xestión dos datos do usuario**
    1. Engadir tarefas.
