@@ -58,9 +58,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    Alternancia entre tema claro e escuro para mellorar a experiencia visual.
 
 12. **Xestión dos datos do usuario**
-   1. Engadir tarefas.
-   2. Eliminar tarefas.
-   3. Completar tarefas.
+   O usuario poderá consultas os seus datos e cambialos de forma que se recalcularán os parámetrosd que sexan dependentes dos datos modificados.
 
 ---
 
