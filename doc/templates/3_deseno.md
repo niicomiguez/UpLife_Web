@@ -48,6 +48,7 @@ Este outro esquema corresponde ao **modo escuro**:
 ## Diagrama de Bases de Datos
 
 Aclaracións sobre o diagrama da base de datos:
+* Os campos cun símbolo dunha chave e en negriña son as chaves primarias.
 * Os campos cun signo de interrogación ao final ("?") poden ser nulos ou non ter valor.
 * Os campos cun símbolo dun copo de neve son únicos.
 
