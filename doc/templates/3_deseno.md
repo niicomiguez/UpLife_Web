@@ -29,7 +29,7 @@ Todas as funcionalidades requiren un inicio de sesión previo.
 
 ## Diagrama de Bases de Datos
 Aclaracións sobre o diagrama da base de datos:
-* Os campos cun signo de interrogación ao final "?" poden ser nulos ou non ter valor.
+* Os campos cun signo de interrogación ao final ("?") poden ser nulos ou non ter valor.
 * Os campos cun símbolo dun copo de neve son únicos.
 Este sería o resultado final.
 ![Esquema db UpLife](/doc/img/EsquemaBdUpLife.png)
