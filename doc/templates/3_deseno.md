@@ -26,6 +26,13 @@ Todas as funcionalidades requiren un inicio de sesión previo.
     3. Plantillas de adestramento
         ![Casos de uso plantillas de adestramento](/doc/img/CasosUsoPremium3.PNG)
 ## Deseño de interface de usuarios
+UpLife ten un gran número de pantallas polo que as separei en grupos do 1 ao 8 e as pantallas de rexistro e inicio de sesión.
+Cando se accede a aplicación mostraráse a pantalla de rexistro , ca que se poderá acceder a de inicio de sesión.
+Unha vez iniciada sesión o usuario accederá a pantalla 1.1, despois poderá ir a calquera pantalla, pois grazas a adición dunha navbar, poderase navegar entre todas as pantallas desde calquera vista.
+Este sería un esquema xeral de todas as pantallas no modo claro da aplicación.
+![Pantallas modo claro](/doc/img/PantallasVistaXeralClaro.PNG)
+Este outro esquema correspondería ao modo escuro da aplicación.
+![Pantallas modo escuro](/doc/img/PantallasVistaXeralEscuro.PNG)
 
 ## Diagrama de Bases de Datos
 Aclaracións sobre o diagrama da base de datos:
