@@ -45,6 +45,9 @@ Este outro esquema corresponde ao **modo escuro**:
 
 ![Pantallas modo escuro](/doc/img/PantallasVistaXeralEscuro.PNG)
 
+En caso de querer visualizar as pantallas de forma mais específica:
+https://www.figma.com/design/Jv5P8X7VR9xLlbcUsJ5yii/finalProject_design?node-id=0-1&m=dev&t=QCN9ciOBpN5ifYQO-1
+
 ## Diagrama de Bases de Datos
 
 Aclaracións sobre o diagrama da base de datos:
