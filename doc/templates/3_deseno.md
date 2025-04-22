@@ -14,8 +14,8 @@ Todas elas requiren un inicio de sesión previo.
    1. Rexistro de alimentos  
       ![Casos de uso rexistro de alimentos](/doc/img/CasosUso1.PNG)
 
-   2. Rexistro de alimentos e xestión de exercicios  
-      ![Casos de uso rexistro de alimentos e xestión de exercicios](/doc/img/CasosUso2.PNG)
+   2. Rexistro de tarefas e xestión de exercicios  
+      ![Casos de uso rexistro de tarefas e xestión de exercicios](/doc/img/CasosUso2.PNG)
 
    3. Cálculo de IMC, cambio de modo e xestión dos datos de usuario  
       ![Casos de uso IMC, cambio de modo e xestión dos datos de usuario](/doc/img/CasosUso3.PNG)
