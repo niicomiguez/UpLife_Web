@@ -104,9 +104,12 @@ Para garantir o cumprimento legal e a seguridade dos datos dos usuarios, aplicar
   - Posibilidade de exercer dereitos (acceso, rectificación, eliminación, etc.).  
   - Información clara sobre o uso de cookies e políticas de privacidade.
 
+Para ver mais información: https://www.boe.es/doue/2016/119/L00001-00088.pdf
+
 - **Lei de Servizos da Sociedade da Información e Comercio Electrónico (LSSI-CE)**  
   - Información clara sobre o responsable da web.  
   - Inclusión de aviso legal e política de privacidade.  
   - Implementación dun sistema de xestión de cookies conforme á normativa.
 
+Para ver mais información: https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758
 ---
