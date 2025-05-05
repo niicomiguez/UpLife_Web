@@ -27,36 +27,54 @@ Web adaptada para ordenadores de todo tipo de pantallas, cunha interface intuiti
 # Retos e Innovación
 
 ## Reto número 1
+
 ### Motivación
-Quixen aprender a **crear e manexar APIs** personalizadas porque era un tema que non traballamos nas clases e consideraba fundamental para mellorar as miñas capacidades como desenvolvedor web. 
-O obxectivo era entender como expor datos desde o backend para consumilos correctamente desde o frontend, algo esencial en proxectos reais.
+
+Este reto naceu co propósito de **aprender a crear e manexar APIs personalizadas**, un ámbito que non se abordou nas clases e que se considera esencial para reforzar as capacidades como desenvolvedor web. 
+O obxectivo principal foi comprender como expor datos desde o backend para que poidan ser consumidos de forma correcta polo frontend, algo clave en proxectos reais.
 
 ### Descrición
-O reto principal foi deseñar e construír unha **API REST** personalizada usando Django e Django REST Framework, que permitise xestionar exercicios da app (crear, consultar, actualizar e eliminar). 
-Isto obrigoume a aprender conceptos novos como enrutado de API, serialización e permisos, e a integralo correctamente no frontend para que os datos se amosasen e actualizasen en tempo real. 
+
+O desafío consistiu no deseño e construción dunha **API REST personalizada** empregando Django e Django REST Framework, que permitise a xestión dos exercicios da aplicación (crear, consultar, actualizar e eliminar). 
+Isto requiriu a adquisición de novos coñecementos en áreas como enrutado de API, serialización e permisos, así como a integración adecuada no frontend para que os datos se amosasen e actualizasen en tempo real.
+
+---
 
 ## Reto número 2
+
 ### Motivación
-Propuxenme aprender a usar o **sistema de routing en Vue** porque nas prácticas habituais traballamos só con compoñentes básicos sen profundizar no enrutado. 
-Parecíame imprescindible para construír aplicacións máis complexas e organizadas, nas que cada vista teña a súa propia ruta.
+
+Este reto tivo como obxectivo **aprender a utilizar o sistema de routing en Vue**, dado que nas prácticas realizadas ata o momento só se traballara con compoñentes básicos sen profundizar no enrutado. 
+Considerouse imprescindible para construír aplicacións máis complexas e organizadas, nas que cada vista dispoña da súa propia ruta.
 
 ### Descrición
-O reto foi integrar **Vue Router** para dividir a app en distintas vistas accesibles mediante rutas, como a páxina de exercicios, o historial ou a pantalla principal. Isto supuxo entender a configuración das rutas, o paso de parámetros e a navegación entre compoñentes mantendo o estado da aplicación. 
+
+O reto consistiu na integración de **Vue Router** para dividir a aplicación en distintas vistas accesibles mediante rutas, como a páxina de exercicios, o historial ou a pantalla principal. 
+Isto implicou comprender a configuración das rutas, o paso de parámetros e a navegación entre compoñentes, mantendo sempre o estado global da aplicación.
+
+---
 
 ## Reto número 3
+
 ### Motivación
-Quería aprender a xestionar o estado global da aplicación de maneira eficiente, xa que até o de agora só usara comunicación directa entre compoñentes.
-Por iso propuxenme empregar **Pinia**, que é a libraría oficial recomendada para xestionar o estado en proxectos Vue actuais.
+
+O obxectivo deste reto foi **aprender a xestionar o estado global da aplicación de maneira eficiente**, xa que ata o momento só se empregara comunicación directa entre compoñentes. 
+Para iso, escolleuse implementar **Pinia**, a libraría oficial recomendada para a xestión do estado en proxectos Vue actuais.
 
 ### Descrición
-O reto foi integrar Pinia para almacenar e compartir datos clave, como a información do usuario logueado ou o estado de sesión, entre diferentes compoñentes da app sen ter que pasar props continuamente. 
+
+O desafío consistiu en integrar Pinia para almacenar e compartir datos clave, como a información do usuario autenticado ou o estado da sesión, entre diferentes compoñentes da aplicación, evitando así o uso excesivo de props e facilitando unha xestión centralizada do estado.
+
+---
 
 ## Reto número 4
+
 ### Motivación
-Na clase só traballamos co servidor de desenvolvemento estándar de Django, que non permite traballar con funcionalidades asincrónicas como os WebSockets. 
-Para levar a cabo a parte en tempo real da miña aplicación, quería aprender a configurar e usar un servidor ASGI real. 
-Por iso decidín empregar **Uvicorn**, algo totalmente novo.
+
+Na formación recibida, só se traballou co servidor de desenvolvemento estándar de Django, o cal non admite funcionalidades asincrónicas como os WebSockets. 
+Para implementar a parte en tempo real da aplicación, resultou necesario **aprender a configurar e utilizar un servidor ASGI real**, motivo polo que se optou por empregar **Uvicorn**.
 
 ### Descrición
-Este reto consistiu en levantar a miña aplicación usando **Uvicorn** como servidor ASGI, permitindo así xestionar peticións HTTP tradicionais e conexións WebSocket nun mesmo servidor. 
-Isto non só fixo posible implementar funcións en tempo real, senón que tamén me permitiu afondar no funcionamento de servidores asincrónicos e na súa configuración práctica.
+
+Este reto consistiu en levantar a aplicación utilizando **Uvicorn** como servidor ASGI, permitindo así xestionar tanto peticións HTTP tradicionais como conexións WebSocket nun mesmo servidor. 
+Grazas a esta implementación foi posible integrar funcións en tempo real e profundizar no funcionamento de servidores asincrónicos e na súa configuración práctica.
