@@ -51,3 +51,12 @@ Por iso propuxenme empregar **Pinia**, que é a libraría oficial recomendada pa
 ### Descrición
 O reto foi integrar Pinia para almacenar e compartir datos clave, como a información do usuario logueado ou o estado de sesión, entre diferentes compoñentes da app sen ter que pasar props continuamente. 
 
+## Reto número 4
+### Motivación
+Na clase só traballamos co servidor de desenvolvemento estándar de Django, que non permite traballar con funcionalidades asincrónicas como os WebSockets. 
+Para levar a cabo a parte en tempo real da miña aplicación, quería aprender a configurar e usar un servidor ASGI real. 
+Por iso decidín empregar **Uvicorn**, algo totalmente novo.
+
+### Descrición
+Este reto consistiu en levantar a miña aplicación usando **Uvicorn** como servidor ASGI, permitindo así xestionar peticións HTTP tradicionais e conexións WebSocket nun mesmo servidor. 
+Isto non só fixo posible implementar funcións en tempo real, senón que tamén me permitiu afondar no funcionamento de servidores asincrónicos e na súa configuración práctica.
