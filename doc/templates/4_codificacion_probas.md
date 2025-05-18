@@ -17,8 +17,22 @@ Web adaptada para ordenadores de todo tipo de pantallas, cunha interface intuiti
 - Xestión dos datos persoais da persoa logueada.
 
 ## Prototipo 2
-### Data: 
+### Data: 20/05/2025 
 ### Descrición:
+
+Aplicación web responsiva, adaptada a todo tipo de dispositivos, cunha interface mellorada tanto a nivel visual como funcional. 
+Con respecto ao primeiro prototipo, incorporáronse diversas funcionalidades novas que amplían a experiencia do usuario e melloran a súa interacción coa plataforma. 
+Entre as melloras máis destacadas atópanse:
+
+- Posibilidade de cambiar o contrasinal mediante un sistema de validación por correo electrónico.
+- Inclusión dos termos e condicións da plataforma, que o usuario debe aceptar no proceso de rexistro.
+- Rexistro e conteo de rachas en tarefas completadas, exercicio físico, alimentación e consumo de auga, promovendo a continuidade dos hábitos.
+- Sistema de medallas que se desbloquean ao cumprir determinados obxectivos, incentivando o compromiso do usuario.
+- Posibilidade de engadir plantillas de exercicios personalizadas e editar os exercicios incluídos en cada unha delas.
+- Creación e edición de grupos de comidas, facilitando unha organización máis detallada da dieta.
+- Xeración de gráficos personalizados que reflicten a cantidade diaria de macronutrintes inxeridos.
+- Visualización de gráficos de progreso para o consumo diario de auga e calorías.
+
 
 ## Prototipo Final
 ### Data: 
@@ -78,3 +92,44 @@ Para implementar a parte en tempo real da aplicación, resultou necesario **apre
 
 Este reto consistiu en levantar a aplicación utilizando **Uvicorn** como servidor ASGI, permitindo así xestionar tanto peticións HTTP tradicionais como conexións WebSocket nun mesmo servidor. 
 Grazas a esta implementación foi posible integrar funcións en tempo real e profundizar no funcionamento de servidores asincrónicos e na súa configuración práctica.
+
+---
+
+## Reto número 5
+
+### Motivación
+
+UpLife non contaba cun sistema de recuperación de contrasinais, polo que, no caso de que un usuario esquecese o seu contrasinal, non tiña forma de acceder de novo á súa conta.  
+O obxectivo deste reto foi implementar un sistema de recuperación seguro e funcional.
+
+### Descrición
+
+Para cumprir este obxectivo foi necesario investigar como enviar correos electrónicos aos usuarios, incluíndo un código aleatorio que lles permitise restablecer o contrasinal de forma segura.
+
+---
+
+## Reto número 6
+
+### Motivación
+
+Para facilitar a comprensión e visualización do progreso dos usuarios, considerouse esencial a implementación de gráficos personalizados.
+
+### Descrición
+
+Este reto consistiu en aprender o funcionamento dos gráficos SVG e integralos na aplicación para mostrar datos como o consumo de auga, calorías e evolución dos hábitos de forma visual e atractiva.
+
+---
+
+## Reto número 7
+
+### Motivación
+
+Co obxectivo de facer a experiencia máis motivadora e divertida, UpLife incorpora un sistema de medallas que premia o esforzo e a constancia do usuario.
+
+### Descrición
+
+O reto consistiu en implementar unha funcionalidade capaz de comprobar automaticamente se un usuario cumpre cos requisitos de cada medalla e, en caso afirmativo, asignarlla á súa conta de forma dinámica.
+
+---
+
+
