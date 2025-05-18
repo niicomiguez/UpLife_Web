@@ -1,6 +1,12 @@
 # Proxecto de fin de ciclo DAW
 
-> *Tarefa*: Realiza unha breve descrición do proxecto (entre 100 e 300 palabras). Resalta o fundamental **coas túas palabras**. Utiliza unha linguaxe correcta, pero natural, que o entenda todo o mundo, incluso e en especial, as persoas que non teñan un coñecemento técnico avanzado. Pode ser un estrato ou resumo dos apartados que se contemplan na memoria.
+**UpLife** é unha aplicación de mellora persoal centrada en axudar aos usuarios a desenvolver hábitos saudables e sostibles, tanto no ámbito físico como no mental. A través dunha interface sinxela e intuitiva, permite organizar tarefas diarias e establecer recordatorios personalizados, facilitando así unha mellor xestión do tempo e da rutina.
+
+Unha das funcionalidades clave de **UpLife** é o rexistro de actividades relacionadas coa saúde: exercicio físico, consumo de auga e alimentación. Os usuarios poden levar un seguimento detallado destes aspectos, visualizando o seu progreso ao longo do tempo mediante gráficos claros e estatísticas personalizadas.
+
+A aplicación tamén incorpora un sistema de recompensas que premia a constancia, motivando aos usuarios a manter rachas de cumprimento dos seus obxectivos. Este enfoque lúdico fomenta o compromiso a longo prazo e convirte a experiencia de mellora persoal nun proceso máis ameno e motivador.
+
+En resumo, **UpLife** ofrece unha solución práctica e completa para aquelas persoas que buscan organizar mellor o seu día a día, coidar da súa saúde e establecer hábitos positivos de maneira progresiva e sostida.
 
 ## Uso
 
