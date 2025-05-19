@@ -99,12 +99,12 @@ Grazas a esta implementación foi posible integrar funcións en tempo real e pro
 
 ### Motivación
 
-UpLife non contaba cun sistema de recuperación de contrasinais, polo que, no caso de que un usuario esquecese o seu contrasinal, non tiña forma de acceder de novo á súa conta.  
-O obxectivo deste reto foi implementar un sistema de recuperación seguro e funcional.
+UpLife non dispoñía dun **sistema de recuperación de contrasinais**, polo que, se un usuario esquecía o seu, non tiña forma de acceder de novo á súa conta.  
+Este reto tiña como obxectivo implementar unha solución segura e eficaz para permitir a recuperación de acceso.
 
 ### Descrición
 
-Para cumprir este obxectivo foi necesario investigar como enviar correos electrónicos aos usuarios, incluíndo un código aleatorio que lles permitise restablecer o contrasinal de forma segura.
+Para iso, foi necesario investigar como **enviar correos electrónicos** aos usuarios incluíndo un **código aleatorio**, que permitise **restablecer o contrasinal** de forma segura e personalizada.
 
 ---
 
@@ -112,11 +112,11 @@ Para cumprir este obxectivo foi necesario investigar como enviar correos electr�
 
 ### Motivación
 
-Para facilitar a comprensión e visualización do progreso dos usuarios, considerouse esencial a implementación de gráficos personalizados.
+Para mellorar a comprensión e visualización do **progreso dos usuarios**, considerouse fundamental incorporar **gráficos personalizados** que mostrasen a información de forma clara e atractiva.
 
 ### Descrición
 
-Este reto consistiu en aprender o funcionamento dos gráficos SVG e integralos na aplicación para mostrar datos como o consumo de auga, calorías e evolución dos hábitos de forma visual e atractiva.
+Este reto implicou aprender o funcionamento dos **gráficos SVG** e integralos na aplicación para representar datos como o consumo de auga, calorías e a evolución dos hábitos do usuario de maneira visual.
 
 ---
 
@@ -124,12 +124,8 @@ Este reto consistiu en aprender o funcionamento dos gráficos SVG e integralos n
 
 ### Motivación
 
-Co obxectivo de facer a experiencia máis motivadora e divertida, UpLife incorpora un sistema de medallas que premia o esforzo e a constancia do usuario.
+Para facer a experiencia máis motivadora e entretida, UpLife incorpora un **sistema de medallas** que premia o esforzo e a constancia dos usuarios.
 
 ### Descrición
 
-O reto consistiu en implementar unha funcionalidade capaz de comprobar automaticamente se un usuario cumpre cos requisitos de cada medalla e, en caso afirmativo, asignarlla á súa conta de forma dinámica.
-
----
-
-
+O reto consistiu en implementar unha funcionalidade que **comproba automaticamente** se un usuario cumpre cos requisitos de cada medalla e, no seu caso, **asignarlla dinámicamente** á súa conta.
