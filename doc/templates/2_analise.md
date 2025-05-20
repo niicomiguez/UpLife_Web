@@ -20,6 +20,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
    1. Rexistro de contas
    2. Inicio de sesión mediante correo e contrasinal
    3. Eliminación da conta.
+   4. Cambio de contrasinal por validación de correo electrónico.
 
 2. **Rexistro de alimentos diarios**  
    1. Engadir comidas.
@@ -54,10 +55,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 10. **Sistema de recompensas e medallas**  
    Obtención de medallas virtuais pola constancia nos rexistros. Algunhas medallas permitirán obter recompensas físicas (camisetas, tazas, chaveiros...).
 
-11. **Modo claro/escuro**  
-   Alternancia entre tema claro e escuro para mellorar a experiencia visual.
-
-12. **Xestión dos datos do usuario**  
+11. **Xestión dos datos do usuario**  
    O usuario poderá consultas os seus datos e cambialos de forma que se recalcularán os parámetros que sexan dependentes dos datos modificados.
 ---
 
