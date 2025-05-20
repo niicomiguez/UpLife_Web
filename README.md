@@ -15,7 +15,13 @@ Inclúe un breve manual de uso ou un vídeo explicativo, segundo consideres axei
 
 ## Sobre a persoa autora
 
-> *Tarefa*: Realiza unha breve descrición de quen es desde unha perspectiva profesional, os teus puntos fortes, tecnoloxías que máis dominas e o motivo de por que te decantaches por este proxecto. **Non máis de 200 palabras**. Indica unha forma fiable de contactar contigo no presente e no futuro.
+Son estudante do ciclo superior de Desenvolvemento de Aplicacións Web, e previamente cursei o de Desenvolvemento de Aplicacións Multiplataforma. Teño experiencia co desenvolvemento full-stack, especialmente empregando Vue.js no frontend e Django no backend, así como xestión de datos con PostgreSQL e o uso de Docker para contornas de desenvolvemento.
+
+Son unha persoa organizada, con boa capacidade de aprendizaxe autónoma e orientada a crear solucións prácticas. Este proxecto xorde da miña motivación por mellorar a produtividade e os hábitos das persoas que traballan fronte ao ordenador, combinando funcionalidades como xestión de tarefas, rexistro de alimentación e actividade física, e sistema de recompensas.
+
+Este traballo reflicte o que aprendín nos ciclos e tamén o enfoque que quero seguir no futuro como desenvolvedor, creando aplicacións útiles, ben estruturadas e con potencial para evolucionar a versións móbiles ou de escritorio.
+
+Pódese contactar comigo a través do correo electrónico: niicomiguez@gmail.com
 
 ## Licencia
 
