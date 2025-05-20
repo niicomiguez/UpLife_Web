@@ -25,11 +25,11 @@ Pódese contactar comigo a través do correo electrónico: niicomiguez@gmail.com
 
 ## Licencia
 
-> *Tarefa*: É requisito INDISPENSABLE licenciar explicitamente o proxecto. Crea un ficheiro `LICENSE` na raíz do repositorio.
+Este proxecto está **protexido**. Todos os **dereitos reservados**. Consulta o ficheiro [LICENSE](./LICENSE) para máis información.
 
 ## Guía de contribución
 
-> *Tarefa*: Se o teu proxecto se trata de software libre, é importante que expoñas como se pode contribuír a el. Algúns exemplos disto son realizar novas funcionalidades, corrección e/ou optimización de código, realización de tests automatizados, novas interfaces de integración, desenvolvemento de plugins, etc. Intenta dar unha mensaxe concisa.
+Este proxecto **non é software libre** e **non se aceptan contribucións externas**. O código está protexido por dereitos de autor e non se permite a súa modificación, redistribución nin uso sen autorización expresa do autor.
 
 ## Memoria
 
