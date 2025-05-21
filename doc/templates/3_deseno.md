@@ -37,13 +37,9 @@ Ao acceder á aplicación, amosarase inicialmente a pantalla de rexistro, desde 
 
 Unha vez iniciada a sesión, o usuario accederá á pantalla 1.1. A partir de aí poderá navegar libremente a calquera outra pantalla grazas á incorporación dunha **barra de navegación**, dispoñible en todas as vistas.
 
-Este sería un esquema xeral de todas as pantallas no **modo claro** da aplicación:
+Este sería un esquema xeral de todas as pantallas da aplicación:
 
 ![Pantallas modo claro](/doc/img/PantallasVistaXeralClaro.PNG)
-
-Este outro esquema corresponde ao **modo escuro**:
-
-![Pantallas modo escuro](/doc/img/PantallasVistaXeralEscuro.PNG)
 
 En caso de querer visualizar as pantallas de forma mais **específica**:
 
