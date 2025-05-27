@@ -13,7 +13,12 @@ En resumo, **UpLife** ofrece unha solución práctica e completa para aquelas pe
 > *Tarefa*: **Indica a URL para poder acceder á túa aplicación web**. 
 Inclúe un breve manual de uso ou un vídeo explicativo, segundo consideres axeitado.
 
-A url de UpLife : [UpLife](https://www.uplife.site)!
+A aplicación está desplegada en Render usando un plan gratuito de maneira que se a páxina está inactiva durante 50 segundos, terá que ser redespregrada.
+
+Deste xeito, a primeira vez que se entre a páxina **tardará uns segundos**.
+
+Enlace a páxina : [UpLife](https://www.uplife.site)!
+
 
 ## Sobre a persoa autora
 
