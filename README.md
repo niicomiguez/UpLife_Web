@@ -13,7 +13,7 @@ En resumo, **UpLife** ofrece unha solución práctica e completa para aquelas pe
 > *Tarefa*: **Indica a URL para poder acceder á túa aplicación web**. 
 Inclúe un breve manual de uso ou un vídeo explicativo, segundo consideres axeitado.
 
-A url de UpLife é : [enlace UpLife](https://www.uplife.site)!
+A url de UpLife : [UpLife](https://www.uplife.site)!
 
 ## Sobre a persoa autora
 
