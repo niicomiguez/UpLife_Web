@@ -13,6 +13,8 @@ En resumo, **UpLife** ofrece unha solución práctica e completa para aquelas pe
 > *Tarefa*: **Indica a URL para poder acceder á túa aplicación web**. 
 Inclúe un breve manual de uso ou un vídeo explicativo, segundo consideres axeitado.
 
+A url de UpLife é : [enlace UpLife](https://www.uplife.site)!
+
 ## Sobre a persoa autora
 
 Son estudante do ciclo superior de Desenvolvemento de Aplicacións Web, e previamente cursei o de Desenvolvemento de Aplicacións Multiplataforma. Teño experiencia co desenvolvemento full-stack, especialmente empregando Vue.js no frontend e Django no backend, así como xestión de datos con PostgreSQL e o uso de Docker para contornas de desenvolvemento.
