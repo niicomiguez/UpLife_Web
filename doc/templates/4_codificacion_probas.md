@@ -20,7 +20,7 @@ Web adaptada para ordenadores de todo tipo de pantallas, cunha interface intuiti
 ### Data: 20/05/2025 
 ### Descrición:
 
-Aplicación web responsiva, adaptada a todo tipo de dispositivos, cunha interface mellorada tanto a nivel visual como funcional. 
+Aplicación web responsiva, adaptada a todo tipo de dispositivos menos tabletas, cunha interface mellorada tanto a nivel visual como funcional. 
 Con respecto ao primeiro prototipo, incorporáronse diversas funcionalidades novas que amplían a experiencia do usuario e melloran a súa interacción coa plataforma. 
 Entre as melloras máis destacadas atópanse:
 
@@ -32,6 +32,27 @@ Entre as melloras máis destacadas atópanse:
 - Creación e edición de grupos de comidas, facilitando unha organización máis detallada da dieta.
 - Xeración de gráficos personalizados que reflicten a cantidade diaria de macronutrintes inxeridos.
 - Visualización de gráficos de progreso para o consumo diario de auga e calorías.
+
+## Prototipo 3
+### Data: 02/05/2025 
+### Descrición:
+
+Web responsiva, adaptada a todo tipo de dispositivos, incluídas tabletas.  
+Realizouse unha mellora visual significativa en toda a aplicación mellorando a adaptabilidade e intuitividade.
+As novas funcionalidades son:
+
+- Despregamento da web en Render. Enlace da páxina [uplife.site](https://uplife.site)
+- Creación dun dominio personalizado usando a plataforma Nominalia.
+- Adición de certificados Let´s Encrypt. 
+- Creación dunha base de datos persistente en Render.
+- Mellora do rendemento da páxina reducindo tempos de carga dos elementos.
+- Xeración de alertas por correo electrónico 2 minutos antes de que se cumpla a hora dunha tarefa.
+- Melloras de adaptabilidade para acceso a páxina sen rato.
+- Implementación de tokens de usuario para bloquear uso malicioso da páxina.
+- Sistema de alertas de obtención das medallas.
+- Creación de páxina 404 para enlaces inexistentes dentro da páxina.
+- Adición de botóns para aumentar ou diminuir de unha en unha unidade no cálculo de altura e peso en Perfil.
+- Implementación da plataforma Cloudinary para o almacenamento de imaxes.
 
 
 ## Prototipo Final
@@ -129,3 +150,48 @@ Para facer a experiencia máis motivadora e entretida, UpLife incorpora un **sis
 ### Descrición
 
 O reto consistiu en implementar unha funcionalidade que **comproba automaticamente** se un usuario cumpre cos requisitos de cada medalla e, no seu caso, **asignarlla dinámicamente** á súa conta.
+
+---
+
+## Reto número 8
+
+### Motivación
+
+Tal e como se indicou no reto número 1, conseguiuse crear APIs personalizadas. Porén, detectouse que calquera persoa podía acceder á información das mesmas simplemente poñendo a URL no navegador.
+
+Aínda que parte dos datos estaban cifrados, iso non resultaba suficiente en termos de seguridade.
+
+### Descrición
+
+Implementouse un sistema de **autentificación mediante tokens en Django**, restrinxindo o acceso ás APIs unicamente a usuarios autenticados.  
+Deste xeito, evitouse calquera posible uso indebido da información e garantíuse un acceso controlado.
+
+Este tipo de control de acceso non foi tratado directamente nas sesións teóricas, polo que requiriu investigar e aplicar solucións adicionais para adaptalo ao proxecto.
+
+---
+
+## Reto número 9
+
+### Motivación
+
+Unha vez despregada a aplicación web na plataforma **Render**, xurdiu a necesidade de xestionar a carga e servizo das imaxes, xa que Render non ofrece soporte nativo para arquivos estáticos.
+
+### Descrición
+
+Para resolver esta limitación, integrouse a plataforma **Cloudinary**, que permite o almacenamento e servizo de imaxes desde a nube.
+
+As imaxes cargadas polos usuarios (como a foto de perfil) son automaticamente enviadas e almacenadas nesta plataforma. A integración supuxo configurar a API de Cloudinary e adaptar o modelo de usuario para aproveitar as súas funcionalidades.
+
+---
+
+## Reto número 10
+
+### Motivación
+
+Despois de publicar a páxina, esta só era accesible escribindo a URL directamente no navegador, o que limitaba a súa visibilidade.
+
+### Descrición
+
+Como mellora, procedeuse ao rexistro da páxina en [Google Search Console](https://search.google.com/search-console), o que permite que sexa **indexada nos motores de busca** e apareza nos resultados ao ser buscada por nome.
+
+Este proceso implicou a verificación do dominio e a subida dun sitemap, pasos que requiren un coñecemento básico de posicionamento e visibilidade web, o non se tratou directamente durante o curso.
