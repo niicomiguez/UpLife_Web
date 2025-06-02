@@ -71,8 +71,7 @@ A aplicación contará con dúas categorías de funcionalidades: **gratuitas** e
 3. **Personalización das comidas**  
    1. Creación de grupos personalizados (ex. almorzo, media mañá, merenda...).
    2. Elección de iconas. 
-   3. Reordenación dos grupos mediante arrastre.
-   4. Eliminación dos grupos.
+   3. Eliminación dos grupos.
 
 4. **Plantillas de adestramento**  
    1. Creación de rutinas prediseñadas (ex. "Pernas", "Peito e tríceps"), personalizables e reutilizables con dous clics. 
