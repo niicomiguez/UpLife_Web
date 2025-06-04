@@ -47,7 +47,7 @@ As novas funcionalidades son:
 - Creación dunha base de datos persistente en Render.
 - Mellora do rendemento da páxina reducindo tempos de carga dos elementos.
 - Xeración de alertas por correo electrónico 2 minutos antes de que se cumpla a hora dunha tarefa.
-- Melloras de adaptabilidade para acceso a páxina sen rato.
+- Melloras de accesibilidade para acceso a páxina sen rato.
 - Implementación de tokens de usuario para bloquear uso malicioso da páxina.
 - Sistema de alertas de obtención das medallas.
 - Creación de páxina 404 para enlaces inexistentes dentro da páxina.
