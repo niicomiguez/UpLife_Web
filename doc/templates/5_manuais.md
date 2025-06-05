@@ -30,7 +30,7 @@ Posteriormente imos a carpeta `cd UpLife_prototipo_final`.
 
 ## 3. Levantar os contedores Docker
 
-Dentro de UpLife_prototipo_final, exeutar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
+Dentro de UpLife_prototipo_final, executar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
 
 ## 4. Instalar e iniciar Vue
 
@@ -43,9 +43,10 @@ Cando teñamos Vue instalado podemos facer simplemente `npm run dev:full` para d
 
 Posibles melloras a incorporar no futuro:
 
+- Adición de intelixencia artificial que faga recomendacións de dietas e rutinas de exercicios en función do usuario.
 - Incorporación de **estatísticas avanzadas** e informes do progreso por semana,mes e ano.
-- Implementación de **notificacións push en tempo real**.
 - Opción de **modo escuro** e personalización da interface gráfica.
+- Implementación de **notificacións push en tempo real**.
 - Recomendacións personalizadas para o usuario.
 - Sincronización con smartwatch.
 - Soporte multilingüe.
