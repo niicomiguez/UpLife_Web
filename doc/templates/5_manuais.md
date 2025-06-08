@@ -26,7 +26,7 @@ Antes de instalar o proxecto, é necesario contar cos seguintes programas instal
 ## 2. Clonar o repositorio de git
 
 Desde a terminal do equipo executamos `git clone https://gitlab.iessanclemente.net/dawo/a22nicolasmr.git`.
-Posteriormente imos a carpeta `cd UpLife_prototipo_final`.
+Posteriormente imos a carpeta `cd UpLife_prototipo3`.
 
 ## 3. Levantar os contedores Docker
 
