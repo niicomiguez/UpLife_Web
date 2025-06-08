@@ -30,7 +30,7 @@ Posteriormente imos a carpeta `cd UpLife_prototipo3`.
 
 ## 3. Levantar os contedores Docker
 
-Dentro de UpLife_prototipo_final, executar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
+Dentro de UpLife_prototipo3, executar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
 
 ## 4. Instalar e iniciar Vue
 
