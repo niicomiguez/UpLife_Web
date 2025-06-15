@@ -56,8 +56,16 @@ As novas funcionalidades son:
 
 
 ## Prototipo Final
-### Data: 
+### Data: 15/06/2025
 ### Descrición:
+
+Aplicación con melloras de rendemento e accesibilidade para os usuarios.
+As melloras principais foron as seguintes:
+
+- Implementación de rodas de carga para bloquear o uso da aplicación mentres o servidor tarda en responder.
+- Adición dun manual de usuario donde se indica de forma detaiada os pasos a seguir polo usuario para poder usar todas as funcionalidades da páxina.
+- Bloqueo do uso dos formularios da páxina mentres esta carga.
+- Implementación de funcións de comprobación a expiración do token JWT.
 
 # Retos e Innovación
 
