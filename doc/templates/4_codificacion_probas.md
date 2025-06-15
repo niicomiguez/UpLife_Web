@@ -67,6 +67,30 @@ As melloras principais foron as seguintes:
 - Bloqueo do uso dos formularios da páxina mentres esta carga.
 - Implementación de funcións de comprobación a expiración do token JWT.
 
+## Funcionalidades acadadas no prototipo final
+
+### Funcionalidades gratis
+
+1. Xestión de usuarios
+2. Rexistro de alimentos diarios
+3. Historial de alimentos
+4. Rexistro de exercicios diarios
+5. Historial de exercicios
+6. Cálculo de macronutrientes
+7. Cálculo das calorías recomendadas
+8. Cálculo do IMC
+9. Xestión de tarefas personalizadas
+10. Sistema de recompensas e medallas
+11. Xestión dos datos do usuario
+
+### Funcionalidades de pago
+
+1. Rexistro de auga inxerida
+2. Historial de auga inxerida
+3. Personalización das comidas
+4. Plantillas de adestramento
+5. Medallas exclusivas e recompensas limitadas
+
 # Retos e Innovación
 
 ## Reto número 1
