@@ -26,11 +26,11 @@ Antes de instalar o proxecto, é necesario contar cos seguintes programas instal
 ## 2. Clonar o repositorio de git
 
 Desde a terminal do equipo executamos `git clone https://gitlab.iessanclemente.net/dawo/a22nicolasmr.git`.
-Posteriormente imos a carpeta `cd UpLife_prototipo3`.
+Posteriormente imos a carpeta `cd UpLife_final`.
 
 ## 3. Levantar os contedores Docker
 
-Dentro de UpLife_prototipo3, executar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
+Dentro de UpLife_final, executar `cd UpLife_api ` para despois facer `docker compose up --build` para construir e levantar os contedores.
 
 ## 4. Instalar e iniciar Vue
 
