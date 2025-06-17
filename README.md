@@ -19,6 +19,8 @@ Para acceder a páxina será indispensable rexistrarse e acceder ca conta creada
 
 Enlace a páxina : [UpLife](https://www.uplife.site)!
 
+Vídeo de uso da páxina: [Vídeo](https://www.youtube.com/watch?v=W9U6pdMH3m4)
+
 
 ## Sobre a persoa autora
 
