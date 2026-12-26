@@ -76,7 +76,7 @@ export default {
       if (isValid) {
         try {
           const response = await axios.post(
-            "https://uplife-final.onrender.com/api/usuarios/",
+            "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/",
             {
               nome: this.nomeCompleto,
               email: this.email,

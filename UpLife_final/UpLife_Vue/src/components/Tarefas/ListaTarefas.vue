@@ -102,7 +102,7 @@ export default {
 
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/tarefas/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -136,7 +136,7 @@ export default {
     async borrarTarefa(id) {
       const token = useUsuarioStore().token;
       try {
-        await fetch(`https://uplife-final.onrender.com/api/tarefas/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/${id}/`, {
           method: "DELETE",
           headers: {
             Authorization: `Bearer ${token}`,
@@ -171,7 +171,7 @@ export default {
       try {
         const updated = { completado: !tarefa.completado };
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/tarefas/${tarefa.id_tarefa}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/${tarefa.id_tarefa}/`,
           {
             method: "PATCH",
             headers: {

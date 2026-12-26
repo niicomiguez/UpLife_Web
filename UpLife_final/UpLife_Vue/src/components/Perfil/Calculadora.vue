@@ -128,7 +128,7 @@ export default {
 
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/usuarios/${this.id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/${this.id}/`,
           {
             method: "PATCH",
             headers: {

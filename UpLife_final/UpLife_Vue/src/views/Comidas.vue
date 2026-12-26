@@ -97,7 +97,7 @@ export default {
         grupos.map(async (grupo) => {
           try {
             const response = await fetch(
-              `https://uplife-final.onrender.com/api/grupos/${grupo.id_grupo}/`,
+              `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/${grupo.id_grupo}/`,
               {
                 headers: {
                   Authorization: `Bearer ${token}`,
@@ -130,7 +130,7 @@ export default {
         const token = store.token;
         try {
           const response = await fetch(
-            `https://uplife-final.onrender.com/api/usuarios/${this.idUsuario}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/${this.idUsuario}/`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,
@@ -161,7 +161,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/grupos/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -199,7 +199,7 @@ export default {
         // eliminar todas as comidas dentro do grupo
         for (const comida of comidas) {
           const res = await fetch(
-            `https://uplife-final.onrender.com/api/comidas/${comida.id_comida}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/${comida.id_comida}/`,
             {
               method: "DELETE",
               headers: {
@@ -213,7 +213,7 @@ export default {
 
         // eliminar o grupo unha vez eliminadas as comidas
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/grupos/${id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/${id}/`,
           {
             method: "DELETE",
             headers: {
@@ -241,7 +241,7 @@ export default {
 
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/comidas/${idComida}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/${idComida}/`,
           {
             method: "DELETE",
             headers: {
@@ -304,7 +304,7 @@ export default {
       const novoValor = this.editando.valor;
       this.editando = { id: null, campo: null, valor: "" };
       try {
-        await fetch(`https://uplife-final.onrender.com/api/comidas/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/${id}/`, {
           method: "PATCH",
           headers: {
             "Content-Type": "application/json",

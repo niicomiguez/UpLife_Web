@@ -61,7 +61,7 @@ export default {
       const novoValor = this.editando.valor;
       this.editando = { id: null, campo: null, valor: "" };
       try {
-        await fetch(`https://uplife-final.onrender.com/api/exercicios/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/${id}/`, {
           method: "PATCH",
           headers: {
             "Content-Type": "application/json",
@@ -98,7 +98,7 @@ export default {
       const hoxe = new Date().toISOString().split("T")[0];
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/exercicios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -120,7 +120,7 @@ export default {
       const hoxe = new Date().toISOString().split("T")[0];
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas-uso/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -136,7 +136,7 @@ export default {
         const plantillasCompletas = await Promise.all(
           usosFiltrados.map(async (uso) => {
             const plantillaResponse = await fetch(
-              `https://uplife-final.onrender.com/api/plantillas/${uso.plantilla}/`,
+              `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${uso.plantilla}/`,
               {
                 headers: { Authorization: `Bearer ${token}` },
               }
@@ -163,7 +163,7 @@ export default {
       const hoxe = new Date().toISOString().split("T")[0];
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas-uso/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -181,7 +181,7 @@ export default {
         if (!uso) return;
 
         await fetch(
-          `https://uplife-final.onrender.com/api/plantillas-uso/${uso.id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/${uso.id}/`,
           {
             method: "DELETE",
             headers: { Authorization: `Bearer ${token}` },
@@ -202,7 +202,7 @@ export default {
       const hoxe = new Date().toISOString().split("T")[0];
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -212,7 +212,7 @@ export default {
           (p) => p.usuario === idUsuario && p.nome === nomePlantilla
         );
 
-        await fetch("https://uplife-final.onrender.com/api/plantillas-uso/", {
+        await fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -236,7 +236,7 @@ export default {
     async eliminarExercicio(id) {
       const token = useUsuarioStore().token;
       try {
-        await fetch(`https://uplife-final.onrender.com/api/exercicios/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/${id}/`, {
           method: "DELETE",
           headers: { Authorization: `Bearer ${token}` },
         });

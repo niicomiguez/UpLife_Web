@@ -111,7 +111,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/tarefas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/",
           {
             method: "POST",
             headers: {

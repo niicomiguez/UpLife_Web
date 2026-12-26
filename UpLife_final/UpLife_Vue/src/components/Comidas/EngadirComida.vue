@@ -51,7 +51,7 @@ export default {
         const usuarioStore = useUsuarioStore();
         const idUsuario = usuarioStore.id;
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/grupos/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/`,
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -104,7 +104,7 @@ export default {
         };
 
         const resComida = await fetch(
-          "https://uplife-final.onrender.com/api/comidas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/",
           {
             method: "POST",
             headers: {
@@ -128,7 +128,7 @@ export default {
         const novaLista = [...comidasExistentes, comidaCreada.id_comida];
 
         const resPatch = await fetch(
-          `https://uplife-final.onrender.com/api/grupos/${this.grupoSeleccionado}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/${this.grupoSeleccionado}/`,
           {
             method: "PATCH",
             headers: {

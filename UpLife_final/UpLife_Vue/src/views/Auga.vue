@@ -74,7 +74,7 @@ export default {
         const token = store.token;
         try {
           const response = await fetch(
-            `https://uplife-final.onrender.com/api/usuarios/${this.idUsuario}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/${this.idUsuario}/`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,
@@ -117,7 +117,7 @@ export default {
       const novoValor = this.editando.valor;
       this.editando = { id: null, campo: null, valor: "" };
       try {
-        await fetch(`https://uplife-final.onrender.com/api/auga/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/${id}/`, {
           method: "PATCH",
           headers: {
             "Content-Type": "application/json",
@@ -139,7 +139,7 @@ export default {
       const token = usuarioStore.token;
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/auga/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -166,7 +166,7 @@ export default {
       const token = usuarioStore.token;
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/auga/${id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/${id}/`,
           {
             method: "DELETE",
             headers: {

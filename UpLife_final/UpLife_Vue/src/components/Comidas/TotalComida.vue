@@ -58,7 +58,7 @@ export default {
       const idUsuario = usuarioStore.id;
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/comidas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,

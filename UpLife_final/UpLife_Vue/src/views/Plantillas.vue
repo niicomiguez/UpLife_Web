@@ -65,7 +65,7 @@ export default {
     async cargarDatos() {
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/",
           {
             headers: { Authorization: `Bearer ${this.token}` },
           }
@@ -94,7 +94,7 @@ export default {
         const exercicios = plantilla.exercicios || [];
         for (const ex of exercicios) {
           const res = await fetch(
-            `https://uplife-final.onrender.com/api/exercicios/${ex.id_exercicio}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/${ex.id_exercicio}/`,
             {
               method: "DELETE",
               headers: { Authorization: `Bearer ${this.token}` },
@@ -105,7 +105,7 @@ export default {
         }
 
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${id}/`,
           {
             method: "DELETE",
             headers: { Authorization: `Bearer ${this.token}` },
@@ -132,7 +132,7 @@ export default {
       try {
         // obter a plantilla
         const res = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${idPlantilla}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${idPlantilla}/`,
           {
             headers: { Authorization: `Bearer ${this.token}` },
           }
@@ -148,7 +148,7 @@ export default {
 
         // actualizar a plantilla sen ese exercicio
         const patchRes = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${idPlantilla}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${idPlantilla}/`,
           {
             method: "PATCH",
             headers: {
@@ -205,7 +205,7 @@ export default {
       const novoValor = this.editando.valor;
       this.editando = { id: null, campo: null, valor: "" };
       try {
-        await fetch(`https://uplife-final.onrender.com/api/exercicios/${id}/`, {
+        await fetch(`https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/${id}/`, {
           method: "PATCH",
           headers: {
             "Content-Type": "application/json",
@@ -224,7 +224,7 @@ export default {
       const novaLista = plantilla.exercicios.map((e) => e.id_exercicio);
       try {
         await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${plantilla.id_plantilla}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${plantilla.id_plantilla}/`,
           {
             method: "PATCH",
             headers: {

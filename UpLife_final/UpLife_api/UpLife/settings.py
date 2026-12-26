@@ -80,9 +80,10 @@ STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 # permitir conexións dos enlaces indicados
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5174",
-    "https://uplife-final.onrender.com",
-    "https://uplife-vue-final.onrender.com",
-    "https://uplife.site"
+    "https://p01--uplife-api--5v4yb9bw7zy8.code.run",
+    "https://up-life-web.vercel.app",
+    "https://uplife.site",
+    "https://www.uplife.site",
 ]
 
 ROOT_URLCONF = 'UpLife.urls'

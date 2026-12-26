@@ -47,7 +47,7 @@ export default {
     async cargarAuga() {
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/auga/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -93,7 +93,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/auga/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/",
           {
             method: "POST",
             headers: {

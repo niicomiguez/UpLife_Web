@@ -57,7 +57,7 @@ export default {
         };
 
         const resEx = await fetch(
-          "https://uplife-final.onrender.com/api/exercicios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/",
           {
             method: "POST",
             headers: {
@@ -82,7 +82,7 @@ export default {
         ];
 
         const resPatch = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${this.plantillaSeleccionada}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${this.plantillaSeleccionada}/`,
           {
             method: "PATCH",
             headers: {
@@ -123,7 +123,7 @@ export default {
         const idUsuario = usuarioStore.id;
 
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/`,
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -137,7 +137,7 @@ export default {
         this.plantillas = plantillas.filter((p) => p.usuario === idUsuario);
 
         const response2 = await fetch(
-          `https://uplife-final.onrender.com/api/categorias/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/categorias/`,
           {
             headers: {
               Authorization: `Bearer ${this.token}`,

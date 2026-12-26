@@ -27,7 +27,7 @@ export default {
 
       try {
         const response = await axios.post(
-          "https://uplife-final.onrender.com/api/login/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/login/",
           {
             username: this.email,
             password: this.contrasinal,

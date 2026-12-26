@@ -111,7 +111,7 @@ export default {
           if (store.modo_aplicacion === "E" && email) {
             try {
               const res = await fetch(
-                "https://uplife-final.onrender.com/enviar-recordatorio/",
+                "https://p01--uplife-api--5v4yb9bw7zy8.code.run/enviar-recordatorio/",
                 {
                   method: "POST",
                   headers: {

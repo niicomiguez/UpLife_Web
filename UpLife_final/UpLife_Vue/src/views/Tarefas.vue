@@ -87,10 +87,10 @@ export default {
       // medalla 11 (plantillas)
       try {
         const [plantillasRes, usosRes] = await Promise.all([
-          fetch("https://uplife-final.onrender.com/api/plantillas/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/", {
             headers: { Authorization: `Bearer ${token}` },
           }),
-          fetch("https://uplife-final.onrender.com/api/plantillas-uso/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/", {
             headers: { Authorization: `Bearer ${token}` },
           }),
         ]);
@@ -165,17 +165,17 @@ export default {
         {
           key: "auga",
           var: "rAuga",
-          url: "https://uplife-final.onrender.com/api/auga/",
+          url: "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/auga/",
         },
         {
           key: "comidas",
           var: "rComidas",
-          url: "https://uplife-final.onrender.com/api/comidas/",
+          url: "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/",
         },
         {
           key: "tarefas",
           var: "rTarefas",
-          url: "https://uplife-final.onrender.com/api/tarefas/",
+          url: "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/",
         },
       ];
 
@@ -234,10 +234,10 @@ export default {
       try {
         // cargar exercicios e usos de plantillas
         const [resEx, resUso] = await Promise.all([
-          fetch("https://uplife-final.onrender.com/api/exercicios/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/", {
             headers: { Authorization: `Bearer ${token}` },
           }),
-          fetch("https://uplife-final.onrender.com/api/plantillas-uso/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/", {
             headers: { Authorization: `Bearer ${token}` },
           }),
         ]);
@@ -305,7 +305,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/tarefas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -400,7 +400,7 @@ export default {
 
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/tarefas/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

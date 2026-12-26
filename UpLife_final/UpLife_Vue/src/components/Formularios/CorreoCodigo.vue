@@ -22,7 +22,7 @@ export default {
 
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/comprobar-email/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/comprobar-email/",
           {
             method: "POST",
             headers: {
@@ -44,7 +44,7 @@ export default {
         localStorage.setItem("codigoConfirmacion", codigo);
 
         const envio = await fetch(
-          "https://uplife-final.onrender.com/enviar-codigo/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/enviar-codigo/",
           {
             method: "POST",
             headers: {

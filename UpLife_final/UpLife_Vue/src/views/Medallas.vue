@@ -63,7 +63,7 @@ export default {
       for (const medalla of this.valorMedallas) {
         try {
           const res = await fetch(
-            `https://uplife-final.onrender.com/api/medallas/${medalla.id_medalla}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/medallas/${medalla.id_medalla}/`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,
@@ -80,7 +80,7 @@ export default {
           // actualizar a medalla como completada no servidor se está completada
           if (medalla.completado && !xaIncluido) {
             const patchRes = await fetch(
-              `https://uplife-final.onrender.com/api/medallas/${medalla.id_medalla}/`,
+              `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/medallas/${medalla.id_medalla}/`,
               {
                 method: "PATCH",
                 headers: {
@@ -121,7 +121,7 @@ export default {
       const token = this.token;
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/medallas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/medallas/",
           {
             headers: {
               Authorization: `Bearer ${token}`,

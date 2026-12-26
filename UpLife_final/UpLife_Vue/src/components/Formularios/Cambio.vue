@@ -33,7 +33,7 @@ export default {
       // atopar un usuario polo seu email
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/obter-usuario-id/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/obter-usuario-id/",
           {
             method: "POST",
             headers: {
@@ -52,7 +52,7 @@ export default {
 
         // cambiar contrasinal
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/usuarios/${data.id_usuario}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/${data.id_usuario}/`,
           {
             method: "PATCH",
             headers: {

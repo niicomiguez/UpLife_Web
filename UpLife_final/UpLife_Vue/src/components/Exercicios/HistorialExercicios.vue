@@ -40,12 +40,12 @@ export default {
     async cargarExercicios() {
       try {
         const [resEx, resUsoPl] = await Promise.all([
-          fetch("https://uplife-final.onrender.com/api/exercicios/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/", {
             headers: {
               Authorization: `Bearer ${this.token}`,
             },
           }),
-          fetch("https://uplife-final.onrender.com/api/plantillas-uso/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/", {
             headers: {
               Authorization: `Bearer ${this.token}`,
             },
@@ -76,7 +76,7 @@ export default {
             .map(async (uso) => {
               try {
                 const plantillaResponse = await fetch(
-                  `https://uplife-final.onrender.com/api/plantillas/${uso.plantilla}/`,
+                  `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${uso.plantilla}/`,
                   {
                     headers: {
                       Authorization: `Bearer ${this.token}`,
@@ -145,7 +145,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/exercicios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/",
           {
             method: "POST",
             headers: {
@@ -175,7 +175,7 @@ export default {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas-uso/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/",
           {
             method: "POST",
             headers: {

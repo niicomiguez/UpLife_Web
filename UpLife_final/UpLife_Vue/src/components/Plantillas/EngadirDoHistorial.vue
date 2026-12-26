@@ -53,7 +53,7 @@ export default {
     async cargarPlantillasUsuario() {
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -73,7 +73,7 @@ export default {
     async cargarExercicios() {
       try {
         const [resEx] = await Promise.all([
-          fetch("https://uplife-final.onrender.com/api/exercicios/", {
+          fetch("https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/", {
             headers: {
               Authorization: `Bearer ${this.token}`,
             },
@@ -124,7 +124,7 @@ export default {
       };
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/api/exercicios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/",
           {
             method: "POST",
             headers: {
@@ -147,7 +147,7 @@ export default {
       if (this.comprobarErro(exercicio.id_exercicio)) return;
       try {
         const plantillaRes = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${idPlantilla}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${idPlantilla}/`,
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -167,7 +167,7 @@ export default {
         }
 
         const patchRes = await fetch(
-          `https://uplife-final.onrender.com/api/plantillas/${idPlantilla}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas/${idPlantilla}/`,
           {
             method: "PATCH",
             headers: {
@@ -201,7 +201,7 @@ export default {
       };
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/api/plantillas-uso/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/plantillas-uso/",
           {
             method: "POST",
             headers: {

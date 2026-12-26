@@ -44,7 +44,7 @@ export default {
     async cargarComidas() {
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/comidas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -83,7 +83,7 @@ export default {
     async cargarGrupos() {
       try {
         const response2 = await fetch(
-          "https://uplife-final.onrender.com/api/grupos/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -121,7 +121,7 @@ export default {
 
         try {
           const response = await fetch(
-            "https://uplife-final.onrender.com/api/comidas/",
+            "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/comidas/",
             {
               method: "POST",
               headers: {
@@ -151,7 +151,7 @@ export default {
           ];
 
           const patchResponse = await fetch(
-            `https://uplife-final.onrender.com/api/grupos/${grupo.id_grupo}/`,
+            `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/grupos/${grupo.id_grupo}/`,
             {
               method: "PATCH",
               headers: {

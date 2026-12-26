@@ -30,7 +30,7 @@ export default {
         };
 
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/tarefas/${this.tarefaActual.id_tarefa}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/tarefas/${this.tarefaActual.id_tarefa}/`,
           {
             method: "PATCH",
             headers: {

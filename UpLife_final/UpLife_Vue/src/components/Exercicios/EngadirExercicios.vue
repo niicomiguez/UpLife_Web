@@ -85,7 +85,7 @@ export default {
         };
 
         const resEx = await fetch(
-          "https://uplife-final.onrender.com/api/exercicios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/exercicios/",
           {
             method: "POST",
             headers: {

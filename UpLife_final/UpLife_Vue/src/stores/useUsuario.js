@@ -47,7 +47,7 @@ export const useUsuarioStore = defineStore("usuario", {
 
       try {
         const response = await fetch(
-          "https://uplife-final.onrender.com/api/usuarios/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -105,7 +105,7 @@ export const useUsuarioStore = defineStore("usuario", {
 
       try {
         const medallasRes = await fetch(
-          "https://uplife-final.onrender.com/api/medallas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/medallas/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -183,7 +183,7 @@ export const useUsuarioStore = defineStore("usuario", {
 
       try {
         const response = await fetch(
-          `https://uplife-final.onrender.com/api/usuarios/${this.id}/`,
+          `https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/usuarios/${this.id}/`,
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
@@ -218,7 +218,7 @@ export const useUsuarioStore = defineStore("usuario", {
 
       try {
         const res = await fetch(
-          "https://uplife-final.onrender.com/api/medallas/",
+          "https://p01--uplife-api--5v4yb9bw7zy8.code.run/api/medallas/",
           {
             headers: {
               Authorization: `Bearer ${this.token}`,
