@@ -86,6 +86,13 @@ CORS_ALLOWED_ORIGINS = [
     "https://www.uplife.site",
 ]
 
+CSRF_TRUSTED_ORIGINS = [
+    "https://p01--uplife-api--5v4yb9bw7zy8.code.run",
+    "https://up-life-web.vercel.app",
+    "https://uplife.site",
+    "https://www.uplife.site",
+]
+
 ROOT_URLCONF = 'UpLife.urls'
 
 TEMPLATES = [
